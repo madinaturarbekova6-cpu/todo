@@ -1,0 +1,12 @@
+.todo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.list{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
